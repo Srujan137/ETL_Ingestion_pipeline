@@ -50,11 +50,11 @@ API → Airflow → S3 (Raw Layer) → Snowflake (Raw Tables)
 
 ```
 .
-├── dags/                # Airflow DAG definitions
-├── scripts/             # API extraction scripts
-├── utils/               # Helper functions
-├── configs/             # Config files (API, AWS, Snowflake)
-└── requirements.txt
+├── airflow/dags/                # Airflow DAG definitions
+├── scripts/                     # API extraction scripts
+├── data/                        # Raw Data
+├── transformed_data/            # Trnasformed Data
+
 ```
 
 ---
