@@ -1,0 +1,22 @@
+services:
+  af:
+    container_name: airflow_impact
+    image: apache/airflow:3.0.0
+    ports:
+      - 8081:8080
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./scripts:/opt/airflow/scripts
+      - ./data:/opt/airflow/data
+      - ./transformed_data:/opt/airflow/transformed_data
+
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=false
+    networks:
+      - my-networks  
+    command: >
+      bash -c "airflow db migrate && airflow standalone"
+    
+networks:
+  my-networks:
+
