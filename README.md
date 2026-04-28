@@ -74,12 +74,4 @@ Designed for ingesting large-scale IoT/operational datasets (10M+ records) to su
 
 ---
 
-## 🚀 Future Improvements
-
-* Integrate **Snowpipe** for near real-time ingestion
-* Add **data validation checks** (Great Expectations)
-* Implement **schema evolution handling**
-
----
-
 Srujan Thaduvai
